@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MET1120FinalPartb-HandsOn/MET1120FinalPartb-HandsOn.vcxproj" />
+</Solution>
